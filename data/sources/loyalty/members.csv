@@ -1,0 +1,201 @@
+member_id,first_name,last_name,email,phone,points_balance,tier,join_date,last_activity,opted_out
+LYL-05000,Danielle,Johnson,john21@example.net,9600133890,49838,Silver,2025-02-14,2025-05-14,1
+LYL-05001,Jèssicà,Herrera,smiller@example.net,19310341316,1566,Silver,2025-08-05,2026-02-23,FALSE
+LYL-05002,Angela,Cohen,perezantonio@example.com,395.376.7242,628,Gold,2025-09-23,2025-05-09,0
+LYL-05003,Tasha,Valencia,frazierdanny@example.net,14627048281,48370,silver,2023-01-14,2025-09-17,false
+LYL-05004,Jôhn,Bradley,millertodd@example.org,7824896383,15608,Platinum,2025-04-03,2025-04-06,true
+LYL-05005,Michele,Jones,joshuawashington@example.net,399-873-7631,46638,Gold,2022-07-25,2025-10-28,0
+LYL-05006,Jôhn,Leblanc,jmorton@example.org,580-813-2677,34062,Platinum,2024-05-15,2026-03-17,TRUE
+LYL-05007,Wesley,Farrell,brianromero@example.org,12913361939,49014,Bronze,2022-03-28,2025-11-13,FALSE
+LYL-05008,Amàndà,Wagner,sarahibarra@example.org,678-498-0841,41760,Platinum,2024-09-14,2025-05-06,0
+LYL-05009,Christopher,Henderson,bradley52@example.net,(486) 801-1280,28507,silver,2022-04-04,2025-08-15,1
+LYL-05010,Angèl,Doyle,kimberly63@example.com,+16165073375,20644,Platinum,2026-02-03,2025-07-15,TRUE
+LYL-05011,Gregory,Estes,benjamin96@example.com,+19816934060,20844,Platinum,2021-07-28,2025-10-14,false
+LYL-05012,Kàitlin,Thompson,richard04@example.com,969-495-7773,8920,BRONZE,2022-07-14,2025-05-09,0
+LYL-05013,Jôhn,Douglas,staffordmichelle@example.org,870-831-7278,29462,Platinum,2024-05-22,2025-07-21,false
+LYL-05014,Matthew,Orozco,taylorjesse@example.net,2315665876,23480,Silver,2024-05-31,2025-07-20,true
+LYL-05015,Rachael,Freeman,ryan06@example.com,+12980699016,7858,Bronze,2023-09-24,2025-09-29,1
+LYL-05016,Casey,Bernard,websterstefanie@example.org,+19926327193,46183,silver,2021-06-19,2026-01-26,FALSE
+LYL-05017,Jôhn,Terry,melissa91@example.net,+18589651850,9720,Bronze,2022-06-11,2025-05-19,TRUE
+LYL-05018,Mèlissà,Rivas,ramirezshannon@example.com,+15967507527,25968,BRONZE,2024-10-25,2025-04-12,0
+LYL-05019,Christopher,Walker,kevinperkins@example.com,+16856685574,11394,Bronze,2023-10-29,2026-03-05,true
+LYL-05020,Michael,Turner,joshuamccann@example.net,1094777520,49026,BRONZE,2023-08-22,2025-06-16,1
+LYL-05021,Omàr,Kerr,michelle64@example.net,(413) 341-2328,9161,Bronze,2022-10-14,2026-02-06,0
+LYL-05022,Màrgàrèt,Jones,lauralarson@example.net,746-488-7719,8566,Silver,2025-05-21,2025-03-25,true
+LYL-05023,Lisa,Costa,vbailey@example.com,674.680.7154,42250,Bronze,2022-04-09,2025-10-23,FALSE
+LYL-05024,Andrea,Pennington,fgilmore@example.org,(393) 524-8086,1428,Bronze,2024-03-12,2025-04-20,1
+LYL-05025,John,Arnold,mlee@example.net,14658404499,8440,Bronze,2021-08-10,2025-09-03,false
+LYL-05026,Pàul,Alvarado,tylerjohnson@example.net,18514718702,3318,Silver,2025-04-27,2025-11-02,FALSE
+LYL-05027,Christopher,Good,wallaceheather@example.org,850.445.5623,25886,Platinum,2023-11-12,2025-10-30,0
+LYL-05028,Scott,Reed,danielle64@example.com,17136959440,11325,Gold,2025-01-28,2026-03-09,1
+LYL-05029,Rebecca,Lucas,kristina09@example.com,+14562328588,18340,Platinum,2024-02-07,2026-01-22,1
+LYL-05030,Emily,Sanders,christopher60@example.com,5179549651,40434,Silver,2024-06-09,2025-09-25,TRUE
+LYL-05031,Derek,Chavez,umatthews@example.org,16405377351,36089,Platinum,2022-05-11,2026-01-14,0
+LYL-05032,Jàmiè,Robinson,markhernandez@example.net,14422284210,8993,Platinum,2022-05-29,2025-10-07,1
+LYL-05033,Kimberly,Palmer,hayesjeffrey@example.net,3849700766,16328,silver,2025-02-24,2026-01-14,FALSE
+LYL-05034,Brenda,Joseph,hvang@example.com,19611836736,46751,Gold,2025-01-20,2025-12-09,true
+LYL-05035,Julie,Watson,angelawillis@example.net,16517656049,22546,BRONZE,2025-01-18,2025-05-21,FALSE
+LYL-05036,Christina,Day,lynchdiane@example.net,+14445502296,11784,Bronze,2023-12-30,2025-04-28,false
+LYL-05037,Nicole,Moore,craigjoseph@example.net,(643) 815-6149,18411,Bronze,2024-09-17,2025-08-22,true
+LYL-05038,Amanda,Hall,charles06@example.org,4969664160,15254,Silver,2023-03-18,2026-03-09,0
+LYL-05039,Sàmuèl,Rodriguez,hchapman@example.org,352-181-8835,17467,BRONZE,2024-08-04,2025-08-03,TRUE
+LYL-05040,Crystàl,Hogan,bellcharles@example.com,954-119-9867,37728,Platinum,2025-10-30,2025-04-11,false
+LYL-05041,Gerald,Wright,hritter@example.net,354-665-9051,11540,Silver,2024-12-30,2026-01-04,FALSE
+LYL-05042,Elizabeth,Calderon,lucasrodney@example.com,454.423.5733,45719,Gold,2023-08-03,2025-11-30,FALSE
+LYL-05043,Màriè,Wise,jenniferwilliams@example.com,473.834.7359,23047,BRONZE,2021-12-25,2026-02-24,FALSE
+LYL-05044,Kàthryn,Nelson,mariahdavis@example.org,260-685-3615,32258,BRONZE,2022-08-21,2025-12-24,false
+LYL-05045,Justin,Gallegos,katherineharrison@example.net,(810) 343-2898,5915,Bronze,2021-06-10,2025-11-02,1
+LYL-05046,John,Butler,millsmichael@example.net,(788) 680-6706,34501,Platinum,2023-11-09,2025-10-28,0
+LYL-05047,Steven,Dominguez,lisabrown@example.com,8439030548,13203,Silver,2022-04-13,2025-11-30,false
+LYL-05048,Tyler,Jimenez,laurie61@example.com,+14451154479,3903,Bronze,2025-12-26,2025-04-27,1
+LYL-05049,Austin,Jones,michael90@example.net,775-857-1928,7269,BRONZE,2022-11-12,2025-11-20,false
+LYL-05050,James,Taylor,hayesrachel@example.com,+14557188442,46172,silver,2025-11-02,2025-11-04,true
+LYL-05051,Raymond,Love,xfox@example.com,+14124517785,19776,Gold,2021-09-05,2025-11-01,1
+LYL-05052,Sarah,Perez,meghan43@example.net,442.449.8182,28630,silver,2025-09-01,2025-06-06,true
+LYL-05053,Sue,Webb,eevans@example.net,427-767-7359,46345,BRONZE,2025-04-11,2025-10-06,TRUE
+LYL-05054,Robert,Estes,lisapeck@example.net,8774701687,23384,Silver,2021-05-21,2025-05-10,TRUE
+LYL-05055,Michael,Morales,michaelroberts@example.com,991-216-5585,24797,Gold,2025-10-02,2025-06-02,TRUE
+LYL-05056,Phillip,Jensen,brittney88@example.net,705-516-9409,11646,silver,2021-05-22,2025-07-09,0
+LYL-05057,Stacy,Rodriguez,alexanderrobert@example.com,8897028385,25663,BRONZE,2022-12-24,2025-06-28,0
+LYL-05058,Michàèl,Ingram,chelsea33@example.com,+17436443757,40067,Silver,2026-02-27,2025-09-13,TRUE
+LYL-05059,Heather,Taylor,johnsantiago@example.net,12304165712,9217,Gold,2021-12-12,2026-02-01,TRUE
+LYL-05060,Wèndy,Sanders,vlopez@example.com,+19044991547,20939,Silver,2025-10-07,2025-11-15,TRUE
+LYL-05061,Richard,Davis,thomasboyle@example.org,(274) 549-9045,46462,silver,2023-12-15,2025-08-28,TRUE
+LYL-05062,Katherine,Pham,kathleenbecker@example.net,+15874851910,29270,Bronze,2021-08-11,2025-10-01,false
+LYL-05063,Ràndy,Velasquez,bethwilliams@example.com,801.704.6226,4442,Gold,2021-06-05,2025-08-04,false
+LYL-05064,Jennifer,Coleman,pmorrow@example.com,231.069.0331,83,Bronze,2024-12-11,2025-06-03,true
+LYL-05065,Barbara,Ray,joel28@example.org,18926870568,10901,Platinum,2024-10-04,2025-04-03,true
+LYL-05066,Deborah,Nielsen,christopher30@example.com,+10139837354,35784,Platinum,2025-09-20,2025-07-26,0
+LYL-05067,Heather,Padilla,jherman@example.com,8544587717,42661,silver,2024-06-23,2025-07-02,1
+LYL-05068,Nôàh,Whitaker,rpierce@example.com,(272) 522-8728,2189,Gold,2022-01-01,2025-05-08,0
+LYL-05069,Alfred,Patel,hsmith@example.net,(608) 621-1823,4862,Gold,2022-01-27,2025-10-21,1
+LYL-05070,Albert,Jackson,pbruce@example.com,218-303-3974,47971,Bronze,2022-08-29,2025-07-13,FALSE
+LYL-05071,Lori,Nicholson,evansanne@example.net,(621) 850-1631,22147,BRONZE,2022-06-15,2025-06-03,FALSE
+LYL-05072,Norman,Bowers,jodistewart@example.org,404.875.4121,2031,Platinum,2023-05-27,2026-01-17,TRUE
+LYL-05073,Gàvin,Adams,trevor12@example.com,13715437993,10295,Bronze,2021-12-28,2025-05-23,0
+LYL-05074,Kelly,Neal,yfaulkner@example.org,519-398-2807,26822,silver,2023-11-03,2025-08-30,FALSE
+LYL-05075,Timothy,Morales,ystephens@example.com,811.352.9096,35397,Gold,2022-09-01,2025-04-16,TRUE
+LYL-05076,Robert,Nixon,guerrajessica@example.com,387-571-7751,6285,Bronze,2023-12-30,2025-06-03,true
+LYL-05077,Crystal,Lopez,vfoster@example.net,13793660334,10065,Bronze,2021-06-17,2025-12-27,false
+LYL-05078,Michàèl,Bruce,lisamccarthy@example.com,(825) 134-1252,19303,silver,2021-09-22,2025-07-18,TRUE
+LYL-05079,James,Cruz,fortiz@example.com,421-903-4043,6356,Bronze,2024-07-18,2025-05-02,1
+LYL-05080,Kàrèn,Evans,colemichael@example.org,+12395962923,5369,Platinum,2023-12-14,2025-05-19,0
+LYL-05081,John,Dawson,kathleenlowe@example.com,16947667116,30863,Platinum,2024-09-27,2026-03-06,TRUE
+LYL-05082,Jessica,Ellis,melissa86@example.org,545.892.9750,35659,Platinum,2023-12-27,2025-07-03,1
+LYL-05083,Rebecca,Martin,ugarrett@example.net,11037129387,24209,Silver,2024-06-03,2026-03-25,true
+LYL-05084,Kiàrà,Mullins,darlenebyrd@example.org,12753269731,30478,Gold,2022-04-04,2025-04-14,1
+LYL-05085,Kristen,Leon,troyrodriguez@example.com,8055269658,4039,Silver,2022-12-14,2025-06-26,TRUE
+LYL-05086,Amanda,Jensen,christopher18@example.org,(285) 569-1463,43787,Gold,2026-03-19,2025-06-24,FALSE
+LYL-05087,Derrick,Smith,hbenton@example.net,5241056481,14910,BRONZE,2025-06-03,2025-10-08,0
+LYL-05088,Michael,Mora,sarahmathews@example.net,4536541951,27435,BRONZE,2025-07-09,2025-08-21,TRUE
+LYL-05089,Jodi,Sanchez,brittany73@example.net,12327060385,37533,Silver,2022-03-17,2025-07-07,true
+LYL-05090,Stephen,Adkins,wagnerdana@example.com,17998062344,46812,Bronze,2021-09-29,2025-07-26,FALSE
+LYL-05091,Michael,Townsend,qparker@example.org,5247903521,37452,silver,2025-03-08,2025-10-25,FALSE
+LYL-05092,Ginà,Pace,aguilarjonathan@example.org,19132721510,11329,Silver,2024-09-09,2025-04-19,1
+LYL-05093,Joshua,Griffin,austinharvey@example.org,687-014-6263,2796,Platinum,2025-05-07,2025-04-05,0
+LYL-05094,Alyssa,Wang,terrigarcia@example.net,14485039652,13232,silver,2024-09-11,2025-11-26,1
+LYL-05095,Jeffery,Fox,riverachristina@example.org,+10292185156,20955,silver,2023-03-21,2026-03-14,0
+LYL-05096,Nichôlàs,Gross,david09@example.com,9593917251,26041,BRONZE,2021-05-21,2025-07-07,false
+LYL-05097,Brandon,Kim,acosta@example.com,6179327104,30025,Bronze,2025-12-10,2025-11-07,TRUE
+LYL-05098,Jessica,Payne,morgantricia@example.com,6296201533,27498,Bronze,2022-02-03,2025-06-28,true
+LYL-05099,Anthôny,Jackson,tiffany71@example.com,4186256527,38530,BRONZE,2025-12-12,2025-12-03,0
+LYL-05100,Bruce,Hughes,rsheppard@example.com,4373416089,6618,Gold,2022-04-19,2025-07-21,FALSE
+LYL-05101,Robin,Jones,jhawkins@example.com,13099861622,17310,Platinum,2026-01-23,2025-08-29,TRUE
+LYL-05102,Pamela,Rivera,brandonalvarez@example.com,6444713247,31001,Bronze,2025-01-08,2025-04-26,1
+LYL-05103,Derek,York,thompsonnancy@example.org,930-870-5345,40517,BRONZE,2025-06-26,2025-06-12,TRUE
+LYL-05104,Michael,Martin,kaitlyn14@example.org,(933) 334-6800,25938,Gold,2022-06-10,2025-08-16,TRUE
+LYL-05105,Màdisôn,Sanders,smithyvonne@example.com,699.744.1715,31143,Gold,2025-10-29,2025-05-29,false
+LYL-05106,Austin,Erickson,matthewreeves@example.net,+13759842824,20378,Gold,2023-04-25,2025-10-19,true
+LYL-05107,Brenda,Ford,ruizmichelle@example.net,691.873.8168,6436,Silver,2024-10-31,2026-03-13,1
+LYL-05108,Valerie,Edwards,smithjoshua@example.org,827.912.9666,29039,Gold,2025-12-13,2025-09-16,false
+LYL-05109,David,Reyes,gary04@example.com,2856257532,42307,Bronze,2021-08-01,2025-03-25,1
+LYL-05110,Cindy,Wheeler,stanleydesiree@example.org,14165761847,48558,Platinum,2025-03-07,2026-02-10,FALSE
+LYL-05111,Chelsea,Strickland,michaelortiz@example.org,(387) 337-5300,33768,Silver,2023-09-09,2025-12-03,0
+LYL-05112,Laurie,Edwards,daviskatherine@example.org,7227557941,26436,Silver,2022-08-27,2025-03-25,FALSE
+LYL-05113,Noah,Howard,huffmannichole@example.net,(777) 216-7014,11386,Silver,2021-09-27,2026-03-22,1
+LYL-05114,Paul,Combs,smithsarah@example.net,175-354-0838,2167,Platinum,2025-05-01,2025-07-09,0
+LYL-05115,Sylvia,Walsh,diamondbryant@example.com,575.899.7571,13048,Gold,2023-05-13,2026-02-14,false
+LYL-05116,Jason,Summers,jenniferrodriguez@example.com,2912779827,26014,silver,2024-06-18,2025-08-08,0
+LYL-05117,Beth,Cross,dalesandoval@example.net,934-654-7226,24409,Platinum,2023-01-15,2025-11-07,FALSE
+LYL-05118,Brandi,Bender,icraig@example.com,10620034244,38461,BRONZE,2025-07-27,2025-07-12,false
+LYL-05119,William,Robles,heather06@example.com,+10439735989,49083,silver,2021-08-13,2025-05-26,0
+LYL-05120,Mark,Mckinney,billmcfarland@example.net,15944798515,3253,Silver,2025-10-09,2025-10-29,FALSE
+LYL-05121,Christine,Wells,wilsonmichael@example.org,305-616-4840,14506,silver,2021-10-28,2025-07-19,1
+LYL-05122,Jamie,Poole,elucas@example.net,+15011024819,42702,Platinum,2021-12-28,2025-08-25,FALSE
+LYL-05123,Kèvin,Miller,qjames@example.org,326.842.4508,583,Platinum,2022-04-11,2026-02-10,1
+LYL-05124,James,White,yorksarah@example.net,5414139755,554,Silver,2022-06-01,2025-12-31,false
+LYL-05125,Lawrence,Floyd,xhill@example.org,+17547812914,46710,silver,2025-12-17,2025-07-11,TRUE
+LYL-05126,Andrea,Stephens,jvaldez@example.com,14278816580,22853,Platinum,2024-11-26,2025-06-14,false
+LYL-05127,Pàul,Hardin,williamsdeborah@example.org,+16498926659,44380,BRONZE,2025-07-10,2026-01-30,FALSE
+LYL-05128,Nicole,Gonzales,chrisschneider@example.org,(322) 959-1365,481,BRONZE,2023-12-08,2026-03-03,TRUE
+LYL-05129,Dylan,Jackson,zacharysullivan@example.net,+11379772369,36795,silver,2024-02-22,2025-11-26,FALSE
+LYL-05130,Rachel,Greene,davisdonna@example.net,+15069865086,44853,Bronze,2023-06-15,2026-01-11,true
+LYL-05131,Kristinè,Lane,meyernicholas@example.org,+16512694486,41982,Gold,2025-01-29,2025-07-09,false
+LYL-05132,Raymond,Taylor,adkinssean@example.net,413.886.5890,42694,Gold,2023-04-28,2025-12-07,1
+LYL-05133,Abigàil,Dawson,bautistalori@example.net,384-309-8839,3720,BRONZE,2023-12-19,2025-08-04,true
+LYL-05134,Jessica,Hansen,michael43@example.net,376.390.4268,9170,silver,2023-01-08,2025-09-19,0
+LYL-05135,Erin,Mosley,olsonjonathan@example.com,+15658804341,17001,Platinum,2024-01-09,2025-03-31,true
+LYL-05136,John,Baker,jameswright@example.net,(911) 790-8075,38209,silver,2022-05-14,2025-12-01,FALSE
+LYL-05137,Brian,Lloyd,cayers@example.net,+17718750036,47615,silver,2021-03-31,2025-11-16,1
+LYL-05138,Ashley,Krause,lisale@example.org,866.932.2702,31177,silver,2025-04-13,2025-03-26,false
+LYL-05139,Corey,Martin,lisawoods@example.net,775-245-5884,43097,BRONZE,2021-04-23,2025-12-11,1
+LYL-05140,Patrick,Mitchell,mirandadavidson@example.com,11125355449,8384,silver,2022-09-15,2025-09-01,false
+LYL-05141,Sharon,Kennedy,johnsonrandy@example.org,6499216433,49998,Silver,2025-12-15,2026-03-07,TRUE
+LYL-05142,Cynthia,Elliott,regina78@example.org,274.456.4240,5852,Silver,2025-05-22,2026-01-15,false
+LYL-05143,Jàcôb,Khan,kfoster@example.net,+13416389448,27556,Gold,2024-07-27,2025-10-19,false
+LYL-05144,Andrew,Compton,joseph70@example.org,+17209735647,30393,Bronze,2021-12-02,2026-01-24,true
+LYL-05145,Jôàn,Johnson,gmoss@example.net,452.088.1474,38245,BRONZE,2021-11-20,2025-10-20,FALSE
+LYL-05146,Thômàs,Carlson,kelli32@example.com,495-900-5281,32799,Bronze,2021-06-29,2026-03-06,TRUE
+LYL-05147,Mario,Mcdonald,caseymoore@example.com,+17708620959,27073,Bronze,2025-01-06,2025-12-11,1
+LYL-05148,Jàmès,Washington,johnsondarlene@example.com,940-539-1037,22457,Platinum,2022-04-12,2025-08-09,FALSE
+LYL-05149,James,Sandoval,angelagrant@example.net,18957761228,9386,Gold,2024-06-06,2026-02-09,TRUE
+LYL-05150,Michàèl,Chavez,csmith@example.com,(324) 043-3504,31954,Gold,2024-04-10,2025-08-22,TRUE
+LYL-05151,Jennifer,Mcguire,tracynolan@example.net,+17197409610,41582,Bronze,2022-09-26,2026-02-13,0
+LYL-05152,Karen,Johnston,walkerkeith@example.com,625-317-9086,49885,Silver,2021-04-20,2025-05-12,FALSE
+LYL-05153,Marcus,Glass,rodriguezrobert@example.com,19590425979,5769,Silver,2025-03-01,2025-08-15,FALSE
+LYL-05154,Misty,Wilkins,cooperlinda@example.com,14538338848,26436,Platinum,2022-11-14,2025-09-13,true
+LYL-05155,Donna,Alvarado,michelle04@example.net,(815) 798-1238,34981,Silver,2021-04-23,2025-06-19,TRUE
+LYL-05156,Sherry,Avery,edwardprince@example.net,(416) 889-3639,21116,BRONZE,2021-05-25,2026-01-13,1
+LYL-05157,Michèllè,Parker,russellstout@example.org,(518) 812-5205,41070,silver,2023-08-15,2025-12-14,1
+LYL-05158,Mèghàn,Harrison,jack67@example.com,+15235306046,20453,Silver,2024-04-09,2025-06-07,0
+LYL-05159,Phillip,Crosby,meyershannon@example.org,5886608680,20061,Silver,2021-12-29,2026-02-05,0
+LYL-05160,Robert,Hayes,shawnmosley@example.org,+14521117518,19059,Platinum,2023-10-22,2026-02-01,TRUE
+LYL-05161,Henry,Roach,adamcannon@example.org,9809733977,22140,Platinum,2023-02-10,2025-06-23,TRUE
+LYL-05162,Mary,Evans,williamsrobert@example.org,+17492998279,32124,Gold,2025-06-06,2025-08-12,1
+LYL-05163,Dànièl,Blair,webbhaley@example.net,15489952997,1253,Silver,2021-07-17,2025-07-12,1
+LYL-05164,Matthew,Castro,alexharris@example.com,448-850-1556,13840,silver,2025-06-03,2026-03-11,0
+LYL-05165,Kevin,Hardy,angela03@example.net,240-568-2996,8071,Gold,2023-01-03,2025-03-27,TRUE
+LYL-05166,Kristen,Strickland,wallaceangel@example.com,(784) 521-8230,24588,silver,2022-11-24,2026-02-06,false
+LYL-05167,Manuel,Lee,amanda71@example.com,5247109881,3184,BRONZE,2024-08-06,2025-05-07,0
+LYL-05168,Thomas,Lowe,reyeschristopher@example.com,399.979.5453,1293,Bronze,2023-08-03,2025-11-01,TRUE
+LYL-05169,Anthôny,Alvarez,timothy24@example.com,18816158148,24920,Bronze,2025-06-26,2025-10-02,FALSE
+LYL-05170,Amy,Young,stevensonjennifer@example.com,699.875.8172,10035,Silver,2022-09-05,2025-10-25,TRUE
+LYL-05171,Jamie,Rich,ashley46@example.net,(209) 862-4058,19733,Platinum,2022-11-17,2025-12-06,TRUE
+LYL-05172,Angèlà,Bridges,mary24@example.net,3204102762,17693,BRONZE,2026-01-15,2025-12-11,FALSE
+LYL-05173,Melanie,Young,robert89@example.com,14096751971,6875,BRONZE,2026-01-13,2025-06-01,TRUE
+LYL-05174,Martin,Gomez,keith09@example.net,+10792904904,7471,Bronze,2021-10-14,2025-11-08,true
+LYL-05175,Jôèl,White,cooperchristopher@example.org,366-372-3950,17235,BRONZE,2022-04-27,2026-01-08,1
+LYL-05176,Leslie,Moreno,davisamanda@example.com,14414967393,19356,Silver,2021-10-13,2025-05-13,0
+LYL-05177,Christopher,Mays,stephanielittle@example.net,619-626-9212,45102,Platinum,2023-06-09,2026-03-22,false
+LYL-05178,Wèndy,Scott,gregory17@example.org,(371) 286-3917,44016,Bronze,2026-01-28,2026-02-20,0
+LYL-05179,Richard,Luna,fernandezaaron@example.net,855.460.1585,32381,Silver,2023-03-03,2026-03-02,0
+LYL-05180,Donald,Lee,tracybrown@example.net,(870) 050-5061,47419,silver,2025-09-05,2026-01-02,0
+LYL-05181,Deborah,Smith,conwaylori@example.org,891.117.9931,15149,Platinum,2023-07-25,2025-06-07,false
+LYL-05182,Robert,Horton,samuelfrost@example.org,(219) 462-0710,6541,Silver,2021-06-04,2025-12-19,0
+LYL-05183,Margaret,Turner,psmith@example.org,+15816958837,44352,Gold,2025-10-05,2025-11-18,true
+LYL-05184,Matthew,Trujillo,vwilliams@example.org,(922) 707-8113,49689,Bronze,2023-05-19,2025-12-14,0
+LYL-05185,Sarah,Gibson,dbrooks@example.net,654.435.2090,42414,Silver,2025-12-29,2026-03-02,false
+LYL-05186,Brittany,Hood,alexis63@example.org,19290600780,40750,Gold,2025-02-02,2025-03-25,TRUE
+LYL-05187,Yôlàndà,Smith,evan79@example.net,+12073726257,11984,Bronze,2024-11-10,2025-11-28,true
+LYL-05188,Kristin,Miller,jill08@example.net,15657905528,17814,Platinum,2021-09-02,2026-02-19,TRUE
+LYL-05189,Wesley,Henderson,brownmichael@example.com,18847951371,42522,Silver,2023-12-23,2025-09-08,0
+LYL-05190,Michàèl,Wallace,carterbryan@example.org,557.988.7749,3843,Silver,2024-09-09,2025-07-09,0
+LYL-05191,Mary,Schwartz,evanwilson@example.com,7277452380,31632,BRONZE,2022-04-07,2025-12-14,TRUE
+LYL-05192,Tara,Payne,deborah47@example.com,7517028140,24887,Gold,2025-08-21,2025-09-22,FALSE
+LYL-05193,Shèrry,Kerr,raymond65@example.com,655.478.1376,47662,Silver,2025-06-11,2025-08-12,true
+LYL-05194,Robert,Peters,jamescollier@example.com,(570) 249-4787,26953,Platinum,2025-08-18,2026-01-13,0
+LYL-05195,Michàèl,Castillo,ooneill@example.net,890.429.0257,20593,Bronze,2021-08-07,2026-03-03,TRUE
+LYL-05196,Helen,Cox,madeline02@example.net,6521328338,48734,BRONZE,2023-02-20,2025-04-12,TRUE
+LYL-05197,Alexandra,Cordova,jenniferjohnson@example.org,822.334.2321,22170,BRONZE,2023-08-05,2026-03-16,FALSE
+LYL-05198,Jack,Bell,thomasjulie@example.com,3553289389,6241,Platinum,2024-10-20,2025-10-17,TRUE
+LYL-05199,Melissa,Wells,scottrosario@example.org,19383615171,22659,silver,2025-01-17,2025-07-25,TRUE

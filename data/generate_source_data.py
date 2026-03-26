@@ -27,7 +27,7 @@ fake = Faker()
 Faker.seed(42)
 random.seed(42)
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_DIR = os.path.join(BASE, "data", "sources")
 
 os.makedirs(os.path.join(SOURCES_DIR, "pos"), exist_ok=True)

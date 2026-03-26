@@ -1,0 +1,14 @@
+{
+  "pos": {
+    "row_count": 215
+  },
+  "ecommerce": {
+    "row_count": 240
+  },
+  "loyalty": {
+    "row_count": 200
+  },
+  "crm": {
+    "row_count": 250
+  }
+}

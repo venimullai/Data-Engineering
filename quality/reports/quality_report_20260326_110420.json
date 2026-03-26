@@ -1,0 +1,1266 @@
+{
+  "run_at": "2026-03-26T11:04:20.629728+00:00",
+  "overall": "PASS",
+  "fail_count": 0,
+  "warn_count": 68,
+  "pass_count": 92,
+  "results": [
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "cust_id",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "cust_id: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "fname",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "fname: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "lname",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "lname: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "phone",
+      "null_rate": 0.1349,
+      "level": "WARN",
+      "message": "phone: 13.5% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "dob",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "dob: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "store_id",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "store_id: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "last_purchase_date",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_purchase_date: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "total_spend_cents",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "total_spend_cents: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "loyalty_flag",
+      "null_rate": 0.3814,
+      "level": "WARN",
+      "message": "loyalty_flag: 38.1% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "_source",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "_ingest_ts",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_ingest_ts: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "_source_file",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source_file: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "_row_hash",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_row_hash: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "phone_normalized",
+      "null_rate": 0.1349,
+      "level": "WARN",
+      "message": "phone_normalized: 13.5% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "dob_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "dob_iso: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "last_purchase_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_purchase_iso: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "total_spend_usd",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "total_spend_usd: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "loyalty_flag_bool",
+      "null_rate": 0.3814,
+      "level": "WARN",
+      "message": "loyalty_flag_bool: 38.1% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "fname_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "fname_clean: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "null_rate",
+      "column": "lname_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "lname_clean: 0.0% nulls"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "_source_file",
+      "level": "WARN",
+      "message": "New column '_source_file' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "_row_hash",
+      "level": "WARN",
+      "message": "New column '_row_hash' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "fname_clean",
+      "level": "WARN",
+      "message": "New column 'fname_clean' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "total_spend_usd",
+      "level": "WARN",
+      "message": "New column 'total_spend_usd' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "_source",
+      "level": "WARN",
+      "message": "New column '_source' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "_ingest_ts",
+      "level": "WARN",
+      "message": "New column '_ingest_ts' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "dob_iso",
+      "level": "WARN",
+      "message": "New column 'dob_iso' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "lname_clean",
+      "level": "WARN",
+      "message": "New column 'lname_clean' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "loyalty_flag_bool",
+      "level": "WARN",
+      "message": "New column 'loyalty_flag_bool' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "last_purchase_iso",
+      "level": "WARN",
+      "message": "New column 'last_purchase_iso' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "schema_drift",
+      "column": "phone_normalized",
+      "level": "WARN",
+      "message": "New column 'phone_normalized' found in pos (schema addition)"
+    },
+    {
+      "source": "pos",
+      "check": "volume",
+      "column": null,
+      "level": "INFO",
+      "message": "No baseline. Current count: 215. Saving as baseline.",
+      "current_count": 215
+    },
+    {
+      "source": "pos",
+      "check": "duplicate_keys",
+      "column": "cust_id",
+      "level": "PASS",
+      "message": "0 duplicate values in key column 'cust_id'",
+      "duplicate_count": 0
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "customer_uuid",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "customer_uuid: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "full_name",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "full_name: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "email_address",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "email_address: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "phone_number",
+      "null_rate": 0.1333,
+      "level": "WARN",
+      "message": "phone_number: 13.3% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "registration_date",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "registration_date: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "last_order_date",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_order_date: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "lifetime_value_usd",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "lifetime_value_usd: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "preferred_category",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "preferred_category: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "marketing_opt_in",
+      "null_rate": 0.275,
+      "level": "WARN",
+      "message": "marketing_opt_in: 27.5% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "country",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "country: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "_source",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "_ingest_ts",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_ingest_ts: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "_source_file",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source_file: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "_row_hash",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_row_hash: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "full_name_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "full_name_clean: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "email_normalized",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "email_normalized: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "phone_normalized",
+      "null_rate": 0.1333,
+      "level": "WARN",
+      "message": "phone_normalized: 13.3% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "country_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "country_iso: 0.0% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "preferred_category_clean",
+      "null_rate": 0.125,
+      "level": "WARN",
+      "message": "preferred_category_clean: 12.5% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "null_rate",
+      "column": "marketing_opt_in_bool",
+      "null_rate": 0.275,
+      "level": "WARN",
+      "message": "marketing_opt_in_bool: 27.5% nulls"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "full_name",
+      "level": "WARN",
+      "message": "New column 'full_name' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "preferred_category",
+      "level": "WARN",
+      "message": "New column 'preferred_category' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "marketing_opt_in_bool",
+      "level": "WARN",
+      "message": "New column 'marketing_opt_in_bool' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "_source_file",
+      "level": "WARN",
+      "message": "New column '_source_file' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "_row_hash",
+      "level": "WARN",
+      "message": "New column '_row_hash' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "marketing_opt_in",
+      "level": "WARN",
+      "message": "New column 'marketing_opt_in' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "phone_number",
+      "level": "WARN",
+      "message": "New column 'phone_number' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "email_address",
+      "level": "WARN",
+      "message": "New column 'email_address' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "_source",
+      "level": "WARN",
+      "message": "New column '_source' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "country",
+      "level": "WARN",
+      "message": "New column 'country' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "_ingest_ts",
+      "level": "WARN",
+      "message": "New column '_ingest_ts' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "registration_date",
+      "level": "WARN",
+      "message": "New column 'registration_date' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "last_order_date",
+      "level": "WARN",
+      "message": "New column 'last_order_date' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "schema_drift",
+      "column": "lifetime_value_usd",
+      "level": "WARN",
+      "message": "New column 'lifetime_value_usd' found in ecommerce (schema addition)"
+    },
+    {
+      "source": "ecommerce",
+      "check": "volume",
+      "column": null,
+      "level": "INFO",
+      "message": "No baseline. Current count: 240. Saving as baseline.",
+      "current_count": 240
+    },
+    {
+      "source": "ecommerce",
+      "check": "duplicate_keys",
+      "column": "customer_uuid",
+      "level": "PASS",
+      "message": "0 duplicate values in key column 'customer_uuid'",
+      "duplicate_count": 0
+    },
+    {
+      "source": "ecommerce",
+      "check": "email_format",
+      "column": "email_normalized",
+      "level": "PASS",
+      "message": "0.0% of emails fail format check",
+      "invalid_rate": 0.0
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "member_id",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "member_id: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "first_name",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "first_name: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "last_name",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_name: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "email",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "email: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "phone",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "phone: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "points_balance",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "points_balance: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "tier",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "tier: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "join_date",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "join_date: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "last_activity",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_activity: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "opted_out",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "opted_out: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "_encoding_issue",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_encoding_issue: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "_source",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "_ingest_ts",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_ingest_ts: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "_source_file",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source_file: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "_row_hash",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_row_hash: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "email_normalized",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "email_normalized: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "phone_normalized",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "phone_normalized: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "tier_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "tier_clean: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "opted_out_bool",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "opted_out_bool: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "join_date_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "join_date_iso: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "last_activity_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_activity_iso: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "first_name_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "first_name_clean: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "null_rate",
+      "column": "last_name_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_name_clean: 0.0% nulls"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "first_name",
+      "level": "WARN",
+      "message": "New column 'first_name' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "_source_file",
+      "level": "WARN",
+      "message": "New column '_source_file' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "phone",
+      "level": "WARN",
+      "message": "New column 'phone' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "join_date",
+      "level": "WARN",
+      "message": "New column 'join_date' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "_row_hash",
+      "level": "WARN",
+      "message": "New column '_row_hash' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "last_activity_iso",
+      "level": "WARN",
+      "message": "New column 'last_activity_iso' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "_source",
+      "level": "WARN",
+      "message": "New column '_source' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "points_balance",
+      "level": "WARN",
+      "message": "New column 'points_balance' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "_ingest_ts",
+      "level": "WARN",
+      "message": "New column '_ingest_ts' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "opted_out",
+      "level": "WARN",
+      "message": "New column 'opted_out' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "_encoding_issue",
+      "level": "WARN",
+      "message": "New column '_encoding_issue' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "tier",
+      "level": "WARN",
+      "message": "New column 'tier' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "last_name",
+      "level": "WARN",
+      "message": "New column 'last_name' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "last_activity",
+      "level": "WARN",
+      "message": "New column 'last_activity' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "opted_out_bool",
+      "level": "WARN",
+      "message": "New column 'opted_out_bool' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "schema_drift",
+      "column": "email",
+      "level": "WARN",
+      "message": "New column 'email' found in loyalty (schema addition)"
+    },
+    {
+      "source": "loyalty",
+      "check": "volume",
+      "column": null,
+      "level": "INFO",
+      "message": "No baseline. Current count: 200. Saving as baseline.",
+      "current_count": 200
+    },
+    {
+      "source": "loyalty",
+      "check": "duplicate_keys",
+      "column": "member_id",
+      "level": "PASS",
+      "message": "0 duplicate values in key column 'member_id'",
+      "duplicate_count": 0
+    },
+    {
+      "source": "loyalty",
+      "check": "email_format",
+      "column": "email_normalized",
+      "level": "PASS",
+      "message": "0.0% of emails fail format check",
+      "invalid_rate": 0.0
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "customer_id",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "customer_id: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "full_name",
+      "null_rate": 0.068,
+      "level": "PASS",
+      "message": "full_name: 6.8% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "email",
+      "null_rate": 0.056,
+      "level": "PASS",
+      "message": "email: 5.6% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "mobile",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "mobile: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "created_at_epoch_ms",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "created_at_epoch_ms: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "updated_at_epoch_ms",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "updated_at_epoch_ms: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "account_status",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "account_status: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "segment",
+      "null_rate": 0.316,
+      "level": "WARN",
+      "message": "segment: 31.6% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "acme_internal_ref",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "acme_internal_ref: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "_source",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "_ingest_ts",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_ingest_ts: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "_source_file",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_source_file: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "_row_hash",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_row_hash: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "email_normalized",
+      "null_rate": 0.056,
+      "level": "PASS",
+      "message": "email_normalized: 5.6% nulls (CRITICAL field)"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "phone_normalized",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "phone_normalized: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "created_at_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "created_at_iso: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "updated_at_iso",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "updated_at_iso: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "account_status_clean",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "account_status_clean: 0.0% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "null_rate",
+      "column": "full_name_clean",
+      "null_rate": 0.068,
+      "level": "PASS",
+      "message": "full_name_clean: 6.8% nulls"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "full_name",
+      "level": "WARN",
+      "message": "New column 'full_name' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "updated_at_epoch_ms",
+      "level": "WARN",
+      "message": "New column 'updated_at_epoch_ms' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "acme_internal_ref",
+      "level": "WARN",
+      "message": "New column 'acme_internal_ref' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "segment",
+      "level": "WARN",
+      "message": "New column 'segment' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "_source_file",
+      "level": "WARN",
+      "message": "New column '_source_file' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "_row_hash",
+      "level": "WARN",
+      "message": "New column '_row_hash' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "updated_at_iso",
+      "level": "WARN",
+      "message": "New column 'updated_at_iso' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "_source",
+      "level": "WARN",
+      "message": "New column '_source' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "created_at_epoch_ms",
+      "level": "WARN",
+      "message": "New column 'created_at_epoch_ms' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "_ingest_ts",
+      "level": "WARN",
+      "message": "New column '_ingest_ts' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "account_status",
+      "level": "WARN",
+      "message": "New column 'account_status' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "mobile",
+      "level": "WARN",
+      "message": "New column 'mobile' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "account_status_clean",
+      "level": "WARN",
+      "message": "New column 'account_status_clean' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "schema_drift",
+      "column": "email",
+      "level": "WARN",
+      "message": "New column 'email' found in crm (schema addition)"
+    },
+    {
+      "source": "crm",
+      "check": "volume",
+      "column": null,
+      "level": "INFO",
+      "message": "No baseline. Current count: 250. Saving as baseline.",
+      "current_count": 250
+    },
+    {
+      "source": "crm",
+      "check": "duplicate_keys",
+      "column": "customer_id",
+      "level": "PASS",
+      "message": "0 duplicate values in key column 'customer_id'",
+      "duplicate_count": 0
+    },
+    {
+      "source": "crm",
+      "check": "email_format",
+      "column": "email_normalized",
+      "level": "PASS",
+      "message": "0.0% of emails fail format check",
+      "invalid_rate": 0.0
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "golden_id",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "golden_id: 0.0% nulls (CRITICAL field)"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "full_name",
+      "null_rate": 0.0127,
+      "level": "PASS",
+      "message": "full_name: 1.3% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "first_name",
+      "null_rate": 0.0127,
+      "level": "PASS",
+      "message": "first_name: 1.3% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "last_name",
+      "null_rate": 0.0127,
+      "level": "PASS",
+      "message": "last_name: 1.3% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "email",
+      "null_rate": 0.1356,
+      "level": "WARN",
+      "message": "email: 13.6% nulls (CRITICAL field)"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "phone",
+      "null_rate": 0.1229,
+      "level": "WARN",
+      "message": "phone: 12.3% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "date_of_birth",
+      "null_rate": 0.1525,
+      "level": "WARN",
+      "message": "date_of_birth: 15.3% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "total_spend_usd",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "total_spend_usd: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "in_loyalty",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "in_loyalty: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "match_confidence",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "match_confidence: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "source_count",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "source_count: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "source_ids",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "source_ids: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "primary_source",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "primary_source: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "last_updated",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "last_updated: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "null_rate",
+      "column": "_created_at",
+      "null_rate": 0.0,
+      "level": "PASS",
+      "message": "_created_at: 0.0% nulls"
+    },
+    {
+      "source": "gold_dim_customer",
+      "check": "duplicate_keys",
+      "column": "golden_id",
+      "level": "PASS",
+      "message": "0 duplicate values in key column 'golden_id'",
+      "duplicate_count": 0
+    }
+  ]
+}
